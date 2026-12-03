@@ -24,7 +24,8 @@ La plantilla usa `mi_proyecto` como nombre. Cámbialo por el de tu proyecto (por
    - el script `mi-proyecto = "mi_proyecto.main:main"` → `clima-app = "clima_app.main:main"`
    - `--cov=mi_proyecto` → `--cov=clima_app`
 3. En `tests/` cambia `from mi_proyecto...` por `from clima_app...`
-4. En los dos README cambia el título, la descripción y `plantilla-python` en la insignia del CI.
+4. En los dos README cambia el título, la descripción y `plantilla-python` en las insignias y en el botón de Codespaces.
+   En `.devcontainer/devcontainer.json` cambia `name`.
 5. Borra este archivo cuando ya no lo necesites.
 
 Para comprobar que no quedó nada sin cambiar:
@@ -45,6 +46,9 @@ pytest
 ```
 
 Desde aquí, cada `git commit` pasa primero por ruff y las demás revisiones.
+
+O ábrelo en **GitHub Codespaces** (botón **Code → Codespaces**): `.devcontainer/devcontainer.json` instala
+Python 3.12, las dependencias y pre-commit al crear el entorno.
 
 ## 4. Activar la seguridad en GitHub
 

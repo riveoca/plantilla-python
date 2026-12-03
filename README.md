@@ -3,6 +3,7 @@
 **Español** · [English](README.en.md)
 
 [![CI](https://github.com/riveoca/plantilla-python/actions/workflows/ci.yml/badge.svg)](https://github.com/riveoca/plantilla-python/actions/workflows/ci.yml)
+[![Versión](https://img.shields.io/github/v/release/riveoca/plantilla-python?label=versión)](https://github.com/riveoca/plantilla-python/releases)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 [![Licencia: MIT](https://img.shields.io/badge/Licencia-MIT-green.svg)](LICENSE)
 
@@ -38,6 +39,12 @@ pip install -e ".[dev]"
 cp .env.example .env              # Luego edita .env con tus valores
 pre-commit install
 ```
+
+### En GitHub Codespaces
+
+Abre el proyecto en el navegador con todo instalado, sin configurar nada en tu equipo:
+
+[![Abrir en GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/riveoca/plantilla-python?quickstart=1)
 
 ## Uso
 
