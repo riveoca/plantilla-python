@@ -74,3 +74,4 @@ Las actualizaciones normales de versiones ya vienen configuradas en `.github/dep
 4. **PR**: `git push -u origin feat/nombre-corto` y abre el pull request. Escribe `Closes #N` para que cierre el issue.
 5. **CI ✅**: espera a que pasen ruff, el formato y las pruebas.
 6. **Merge**: une el PR a `main` y borra la rama.
+7. **Versión**: al publicar, sube la versión con SemVer según [VERSIONADO.md](VERSIONADO.md).
